@@ -1,4 +1,4 @@
-# Amazon Sales Analytics using & Power BI
+# Amazon Sales Analytics using MySQL& Power BI
 
 ## Dashboard Preview
 
